@@ -64,7 +64,7 @@ permalink: /photography/
       <img src="/assets/images/photography/Toco%20Toucan.jpg" alt="Toco Toucan photographed in Amsterdam">
       <p class="bird-caption">Amsterdam, the Netherlands, 2023</p>
     </div>
-    
+
     <div class="bird-card">
       <img src="/assets/images/photography/Blue-tailed%20bee-eater.jpg" alt="Blue-tailed bee-eater photographed in Amsterdam">
       <p class="bird-caption">Amsterdam, the Netherlands, 2023</p>
@@ -90,6 +90,39 @@ permalink: /photography/
       <p class="bird-caption">San Antonio, Texas, USA, 2025</p>
     </div>
 
+
+  </div>
+
+</section>
+
+<section class="bird-spotlight">
+
+  <div class="bird-spotlight-heading">
+    <h2>THE NETHERLANDS</h2>
+    <div class="bird-spotlight-line"></div>
+  </div>
+
+  <div class="bird-grid">
+
+    <div class="bird-card">
+      <img src="/assets/images/photography/NL(1).jpg" alt="The Netherlands photograph 1">
+    </div>
+
+    <div class="bird-card">
+      <img src="/assets/images/photography/NL(2).jpg" alt="The Netherlands photograph 2">
+    </div>
+
+    <div class="bird-card">
+      <img src="/assets/images/photography/NL(3).jpg" alt="The Netherlands photograph 3">
+    </div>
+
+    <div class="bird-card">
+      <img src="/assets/images/photography/NL(4).jpg" alt="The Netherlands photograph 4">
+    </div>
+
+    <div class="bird-card">
+      <img src="/assets/images/photography/NL(5).jpg" alt="The Netherlands photograph 5">
+    </div>
 
   </div>
 
