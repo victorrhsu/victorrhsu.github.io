@@ -115,6 +115,10 @@ permalink: /photography/
       <img src="/assets/images/photography/NL(5).jpg" alt="The Netherlands photograph 5">
     </div>
 
+     <div class="bird-card">
+      <img src="/assets/images/photography/NL(6).jpg" alt="The Netherlands photograph 6">
+    </div>
+
   </div>
 
 </section>
