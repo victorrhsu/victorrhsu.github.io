@@ -39,6 +39,43 @@ permalink: /photography/
 <section class="bird-spotlight">
 
   <div class="bird-spotlight-heading">
+    <h2>THE NETHERLANDS</h2>
+    <div class="bird-spotlight-line"></div>
+  </div>
+
+  <div class="bird-grid">
+
+    <div class="bird-card">
+      <img src="/assets/images/photography/NL(1).jpg" alt="The Netherlands photograph 1">
+    </div>
+
+    <div class="bird-card">
+      <img src="/assets/images/photography/NL(2).jpg" alt="The Netherlands photograph 2">
+    </div>
+
+    <div class="bird-card">
+      <img src="/assets/images/photography/NL(3).jpg" alt="The Netherlands photograph 3">
+    </div>
+
+    <div class="bird-card">
+      <img src="/assets/images/photography/NL(4).jpg" alt="The Netherlands photograph 4">
+    </div>
+
+    <div class="bird-card">
+      <img src="/assets/images/photography/NL(5).jpg" alt="The Netherlands photograph 5">
+    </div>
+
+     <div class="bird-card">
+      <img src="/assets/images/photography/NL(6).JPG" alt="The Netherlands photograph 6">
+    </div>
+
+  </div>
+
+</section>
+
+<section class="bird-spotlight">
+
+  <div class="bird-spotlight-heading">
     <h2>BIRD SPOTLIGHT</h2>
     <div class="bird-spotlight-line"></div>
   </div>
@@ -81,43 +118,6 @@ permalink: /photography/
       <img src="/assets/images/photography/bird_1.JPG" alt="Bird photographed in San Antonio">
     </div>
 
-
-  </div>
-
-</section>
-
-<section class="bird-spotlight">
-
-  <div class="bird-spotlight-heading">
-    <h2>THE NETHERLANDS</h2>
-    <div class="bird-spotlight-line"></div>
-  </div>
-
-  <div class="bird-grid">
-
-    <div class="bird-card">
-      <img src="/assets/images/photography/NL(1).jpg" alt="The Netherlands photograph 1">
-    </div>
-
-    <div class="bird-card">
-      <img src="/assets/images/photography/NL(2).jpg" alt="The Netherlands photograph 2">
-    </div>
-
-    <div class="bird-card">
-      <img src="/assets/images/photography/NL(3).jpg" alt="The Netherlands photograph 3">
-    </div>
-
-    <div class="bird-card">
-      <img src="/assets/images/photography/NL(4).jpg" alt="The Netherlands photograph 4">
-    </div>
-
-    <div class="bird-card">
-      <img src="/assets/images/photography/NL(5).jpg" alt="The Netherlands photograph 5">
-    </div>
-
-     <div class="bird-card">
-      <img src="/assets/images/photography/NL(6).JPG" alt="The Netherlands photograph 6">
-    </div>
 
   </div>
 
