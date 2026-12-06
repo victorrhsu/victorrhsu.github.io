@@ -47,47 +47,38 @@ permalink: /photography/
 
     <div class="bird-card">
       <img src="/assets/images/photography/Birdie_2.jpg" alt="Bird photographed in Leiden">
-      <p class="bird-caption">Leiden, the Netherlands, 2021</p>
     </div>
 
     <div class="bird-card">
       <img src="/assets/images/photography/bird_2.JPG" alt="Birds photographed in Austin">
-      <p class="bird-caption">Austin, Texas, USA, 2026</p>
     </div>
 
     <div class="bird-card">
       <img src="/assets/images/photography/Robbin.jpg" alt="Robin photographed in Leiden">
-      <p class="bird-caption">Leiden, the Netherlands, 2021</p>
     </div>
 
      <div class="bird-card">
       <img src="/assets/images/photography/Toco%20Toucan.jpg" alt="Toco Toucan photographed in Amsterdam">
-      <p class="bird-caption">Amsterdam, the Netherlands, 2023</p>
     </div>
 
     <div class="bird-card">
       <img src="/assets/images/photography/Blue-tailed%20bee-eater.jpg" alt="Blue-tailed bee-eater photographed in Amsterdam">
-      <p class="bird-caption">Amsterdam, the Netherlands, 2023</p>
     </div>
 
     <div class="bird-card">
       <img src="/assets/images/photography/Grey%20Heron.jpg" alt="Grey Heron photographed in Alphen aan den Rijn">
-      <p class="bird-caption">Alphen aan den Rijn, the Netherlands, 2023</p>
     </div>
 
     <div class="bird-card">
       <img src="/assets/images/photography/Birdie.jpg" alt="Bird photographed in Leiden">
-      <p class="bird-caption">Leiden, the Netherlands, 2021</p>
     </div>
 
     <div class="bird-card">
       <img src="/assets/images/photography/bird_3.JPG" alt="Bird photographed in Austin">
-      <p class="bird-caption">Austin, Texas, USA, 2025</p>
     </div>
 
     <div class="bird-card">
       <img src="/assets/images/photography/bird_1.JPG" alt="Bird photographed in San Antonio">
-      <p class="bird-caption">San Antonio, Texas, USA, 2025</p>
     </div>
 
 
