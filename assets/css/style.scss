@@ -1,3 +1,4 @@
+
 ---
 ---
 
@@ -55,3 +56,163 @@ footer {
   padding-top: 65px;
 }
 
+
+/* ========================================
+   MOBILE NAVIGATION
+   Hidden on laptops and iPads
+   ======================================== */
+
+.mobile-nav {
+  display: none;
+}
+
+
+/* ========================================
+   PHONE LAYOUT ONLY
+   ======================================== */
+
+@media screen and (max-width: 767px) {
+
+  body {
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Hide original desktop navigation */
+
+  .top-nav {
+    display: none;
+  }
+
+  /* Mobile navigation bar */
+
+  .mobile-nav {
+    display: block;
+    width: 100%;
+    background-color: #3F597C;
+    color: white;
+    box-sizing: border-box;
+  }
+
+  .mobile-nav summary {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 70px;
+    cursor: pointer;
+    list-style: none;
+  }
+
+  .mobile-nav summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .mobile-title {
+    font-size: 22px;
+    font-weight: normal;
+    color: white;
+  }
+
+  /* Hamburger menu icon */
+
+  .hamburger {
+    position: absolute;
+    left: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .hamburger span {
+    display: block;
+    width: 26px;
+    height: 2px;
+    background-color: white;
+    border-radius: 2px;
+  }
+
+  /* Expandable navigation menu */
+
+  .mobile-links {
+    padding: 0 30px 20px;
+  }
+
+  .mobile-links a {
+    display: block;
+    padding: 12px 0;
+    font-size: 18px;
+    font-weight: normal;
+    color: #d9d9d9;
+    text-decoration: none;
+  }
+
+  .mobile-links a:hover,
+  .mobile-links a.active {
+    color: white;
+  }
+
+  /* Single-column layout */
+
+  .wrapper {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  /* Center profile information */
+
+  header {
+    position: static;
+    float: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    padding: 35px 20px 0;
+    box-sizing: border-box;
+    text-align: center;
+  }
+
+  /* Profile photo above name */
+
+  header > img {
+    order: -1;
+    width: 220px;
+    height: 220px;
+    max-width: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: 30% center;
+    margin: 0 auto 25px;
+  }
+
+  /* Name below profile photo */
+
+  header h1 {
+    font-size: 28px;
+    margin: 0 0 18px;
+  }
+
+  /* Center CV, LinkedIn and ORCID */
+
+  header div {
+    justify-content: center;
+  }
+
+  /* Biography and main content */
+
+  section {
+    float: none;
+    width: 100%;
+    padding: 25px 25px 35px;
+    margin: 0;
+    border: none;
+    box-sizing: border-box;
+    text-align: center;
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+}
