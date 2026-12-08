@@ -15,7 +15,7 @@ title: Home
     <span class="phone-menu-icon" aria-hidden="true">☰</span>
     Victor Y. Hsu
   </summary>
-  <a href="/">Home</a>
+  <a href="/" class="active">Home</a>
   <a href="/dissertation">Dissertation</a>
   <a href="/teaching">Teaching</a>
   <a href="/photography">Photography</a>
