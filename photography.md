@@ -122,3 +122,28 @@ permalink: /photography/
   </div>
 
 </section>
+
+<section class="bird-spotlight">
+
+  <div class="bird-spotlight-heading">
+    <h2>THE WESTERN ALPS</h2>
+    <div class="bird-spotlight-line"></div>
+  </div>
+
+  <div class="bird-grid">
+
+    <div class="bird-card">
+      <img src="/assets/images/photography/alps(1).jpg" alt="The Western Alps photograph 1">
+    </div>
+
+    <div class="bird-card">
+      <img src="/assets/images/photography/alps(2).jpg" alt="The Western Alps photograph 2">
+    </div>
+
+    <div class="bird-card">
+      <img src="/assets/images/photography/alps(3).jpg" alt="The Western Alps photograph 3">
+    </div>
+
+  </div>
+
+</section>
