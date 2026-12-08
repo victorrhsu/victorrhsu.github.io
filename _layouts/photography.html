@@ -235,10 +235,59 @@
         height: auto;
       }
     }
+
+
+    /* ========================================
+       NEW: PHONE NAVIGATION ONLY
+       ======================================== */
+
+    /* Hide phone navigation on laptops and iPads */
+
+    #photo-phone-nav {
+      display: none;
+    }
+
+    @media screen and (max-width: 600px)
+      and (hover: none)
+      and (pointer: coarse) {
+
+      /* Hide original navigation on phones */
+
+      #photo-nav {
+        display: none;
+      }
+
+      /* Display phone hamburger navigation */
+
+      #photo-phone-nav {
+        display: block;
+        position: sticky;
+        top: 0;
+        width: 100%;
+        box-sizing: border-box;
+        z-index: 1000;
+      }
+
+      /* Avoid unnecessary space below navigation */
+
+      .photography-content {
+        padding-top: 0;
+      }
+
+      /* Highlight current page */
+
+      #photo-phone-nav a.active {
+        color: white;
+      }
+
+    }
+
   </style>
 </head>
 
 <body>
+
+  <!-- Original laptop and iPad navigation -->
 
   <nav class="top-nav" id="photo-nav">
     <a href="/">Home</a>
@@ -246,6 +295,23 @@
     <a href="/teaching">Teaching</a>
     <a href="/photography" class="active">Photography</a>
   </nav>
+
+
+  <!-- NEW: Phone-only hamburger navigation -->
+
+  <details class="phone-nav" id="photo-phone-nav">
+    <summary>
+      <span class="phone-menu-icon" aria-hidden="true">☰</span>
+      Victor Y. Hsu
+    </summary>
+
+    <a href="/">Home</a>
+    <a href="/dissertation">Dissertation</a>
+    <a href="/teaching">Teaching</a>
+    <a href="/photography" class="active">Photography</a>
+
+  </details>
+
 
   <main class="photography-content">
     {{ content }}
