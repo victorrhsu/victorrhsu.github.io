@@ -1,7 +1,7 @@
 ---
 layout: photography
-title: Photography
-permalink: /photography/
+title: Personal
+permalink: /personal/
 ---
 
 <div class="photo-slider">
