@@ -10,6 +10,4 @@ permalink: /teaching/
   <a href="/personal/">Personal</a>
 </nav>
 
-## Teaching
-
-Coming soon.
+I am particularly interested in and well prepared to teach courses in American Politics, U.S. Judicial Politics, Comparative Judicial Politics, and Constitutional Law. Below is a list of courses for which I have served as a TA.
