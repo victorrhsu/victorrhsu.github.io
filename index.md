@@ -22,6 +22,10 @@ I received a B.A. in Political Science from National Cheng Kung University in Ta
     color: #267cb9 !important;
     font-weight: normal !important;
   }
+
+  .publication-list a:hover {
+    text-decoration: underline !important;
+  }
 </style>
 
 <ol class="publication-list" style="display: grid; row-gap: 8px; padding-left: 20px; margin-left: 0;">
