@@ -10,9 +10,7 @@ permalink: /teaching/
   <a href="/personal/">Personal</a>
 </nav>
 
-I am particularly interested in teaching courses on courts and,
-more broadly, legal institutions, both in the U.S. context
-and from a comparative perspective.
+I am particularly interested in teaching introductory courses in American politics, as well as courses on courts or, more broadly, legal institutions, both in the U.S. context and from a comparative perspective.
 
 ## Sample Courses
 
