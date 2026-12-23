@@ -18,6 +18,6 @@ and from a comparative perspective.
 
 **Constitutional Law** (upper-level undergraduate) [Syllabus]
 
-**Judicial Politics** (U.S.-focused, upper-level undergraduate) [Syllabus]
+**Judicial Politics** (U.S.-focused, upper-level undergraduate / graduate) [Syllabus]
 
 ## Teaching Experience
