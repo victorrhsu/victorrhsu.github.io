@@ -21,7 +21,7 @@ I am prepared to teach (1) introductory courses in American politics and (2) cou
 <h2 style="font-size: 20px; margin-top: 40px; border-bottom: 2px solid #d3d3d3; padding-bottom: 2px;">Teaching Experience</h2>
 
 <p style="margin-bottom: 15px;">
-  <strong>Teaching Assistant</strong>, <em>University of Texas at Austin</em>
+  <em>Teaching Assistant</em>, University of Texas at Austin
 </p>
 
 <div style="display: grid; grid-template-columns: 1fr auto; column-gap: 20px; row-gap: 8px; align-items: baseline;">
