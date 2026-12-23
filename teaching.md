@@ -14,7 +14,7 @@ I am particularly interested in teaching introductory courses in American politi
 
 ### Sample Courses
 
-<hr style="border: none; border-top: 2px solid #d3d3d3; height: 0; margin: 8px 0 20px;">
+<hr style="border: none; border-top: 3px solid #d3d3d3; height: 0; margin: 8px 0 20px;">
 
 **Constitutional Law** (upper-level undergraduate) [Syllabus]
 
@@ -22,4 +22,4 @@ I am particularly interested in teaching introductory courses in American politi
 
 ### Teaching Experience
 
-<hr style="border: none; border-top: 2px solid #d3d3d3; height: 0; margin: 8px 0 20px;">
+<hr style="border: none; border-top: 3px solid #d3d3d3; height: 0; margin: 8px 0 20px;">
