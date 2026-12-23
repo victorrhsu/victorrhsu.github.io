@@ -13,6 +13,6 @@ Welcome! I’m a PhD student specializing in Public Law in the Department of Gov
 
 I received a B.A. in Political Science from National Cheng Kung University in Taiwan and an M.Sc. in Political Science from Universiteit Leiden in the Netherlands.
 
-<h2 style="font-size: 20px; margin-top: 40px;">Publications</h2>
+<h2 style="font-size: 20px; margin-top: 40px; margin-bottom: 4px;">Publications</h2>
 
-<hr style="border: none; border-top: 3px solid #d3d3d3; height: 0; margin: 8px 0 20px;">
+<hr style="border: none; border-top: 4px solid #d3d3d3; height: 0; margin: 0 0 20px;">
