@@ -10,6 +10,18 @@ permalink: /teaching/
   <a href="/personal/">Personal</a>
 </nav>
 
-I am particularly interested in teaching courses on courts or, more broadly, legal institutions, both in the U.S. context and from a comparative perspective.
+I am particularly interested in teaching courses on courts and, 
+more broadly, legal institutions, both in the U.S. context 
+and from a comparative perspective.
 
-Below is a list of courses for which I have served as a TA.
+## Sample Courses
+
+<hr style="border: 0; border-top: 1px solid #d3d3d3; margin: 8px 0 20px;">
+
+**Constitutional Law** (upper-level undergraduate) [Syllabus]
+
+**Judicial Politics** (U.S.-focused, upper-level undergraduate) [Syllabus]
+
+## Teaching Experience
+
+<hr style="border: 0; border-top: 1px solid #d3d3d3; margin: 8px 0 20px;">
