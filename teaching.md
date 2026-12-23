@@ -15,8 +15,8 @@ I am prepared to teach (1) introductory courses in American politics and (2) cou
 <h2 style="font-size: 20px; margin-top: 40px; border-bottom: 2px solid #d3d3d3; padding-bottom: 2px;">Sample Courses</h2>
 
 <div style="display: grid; row-gap: 8px;">
-  <span><strong>Constitutional Law</strong> (upper-level undergraduate) [Syllabus]</span>
-  <span><strong>Judicial Politics</strong> (U.S.-focused, upper-level undergraduate / graduate) [Syllabus]</span>
+  <span>Constitutional Law (upper-level undergraduate) [Syllabus]</span>
+  <span>Judicial Politics (U.S.-focused, upper-level undergraduate / graduate) [Syllabus]</span>
 </div>
 
 <h2 style="font-size: 20px; margin-top: 40px; border-bottom: 2px solid #d3d3d3; padding-bottom: 2px;">Teaching Experience</h2>
