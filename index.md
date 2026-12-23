@@ -27,11 +27,11 @@ I received a B.A. in Political Science from National Cheng Kung University in Ta
 <ol class="publication-list" style="display: grid; row-gap: 8px; padding-left: 20px; margin-left: 0;">
   <li value="2" style="margin: 0;">
     <a href="https://doi.org/10.1007/s11109-026-10234-8">May It Please the People: Policy Responsiveness and Feedback in Prosecutorial Elections.</a>
-    (with Bethany Albertson) <em>Political Behavior</em>. 2026. Online first.
+    (with Bethany Albertson). <em>Political Behavior</em>. 2026. Online first.
   </li>
 
   <li value="1" style="margin: 0;">
     <a href="https://www.cambridge.org/core/journals/asian-journal-of-law-and-society/article/court-as-a-means-of-legislative-position-avoidance-evidence-from-the-samesex-marriage-decision-in-taiwan/17BBC1AFF71B3F8D1E3D81D779D522FC">A Court as a Means of Legislative Position Avoidance: Evidence from the Same-Sex Marriage Decision in Taiwan.</a>
-    (with Yu-Hsien Sung and Chin-Shou Wang) <em>Asian Journal of Law and Society</em>. 2023. 10(1):107–130.
+    (with Yu-Hsien Sung and Chin-Shou Wang). <em>Asian Journal of Law and Society</em>. 2023. 10(1):107–130.
   </li>
 </ol>
