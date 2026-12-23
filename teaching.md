@@ -49,15 +49,4 @@ I am prepared to teach (1) introductory courses in American politics and (2) cou
   <span>American Government</span>
   <span style="text-align: right; color: #666;">Fall 2023, Summer 2024</span>
 
-   <span>Judicial Politics</span>
-  <span style="text-align: right; color: #666;">Fall 2026</span>
-
-  <span>Constitutional Interpretation</span>
-  <span style="text-align: right; color: #666;">Spring 2026</span>
-
-  <span>Judicial Process and Behavior</span>
-  <span style="text-align: right; color: #666;">Fall 2025</span>
-
-  <span>Comparative Legal Systems</span>
-  <span style="text-align: right; color: #666;">Spring 2025</span>
 </div>
