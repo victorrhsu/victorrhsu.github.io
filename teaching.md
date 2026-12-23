@@ -12,7 +12,7 @@ permalink: /teaching/
 
 I am particularly interested in teaching introductory courses in American politics, as well as courses on courts or, more broadly, legal institutions, both in the U.S. context and from a comparative perspective.
 
-### Sample Courses
+<h2 style="font-size: 20px;">Sample Courses</h2>
 
 <hr style="border: none; border-top: 3px solid #d3d3d3; height: 0; margin: 8px 0 20px;">
 
@@ -20,6 +20,8 @@ I am particularly interested in teaching introductory courses in American politi
 
 **Judicial Politics** (U.S.-focused, upper-level undergraduate / graduate) [Syllabus]
 
-### Teaching Experience
+
+
+<h2 style="font-size: 20px;">Teaching Experience</h2>
 
 <hr style="border: none; border-top: 3px solid #d3d3d3; height: 0; margin: 8px 0 20px;">
