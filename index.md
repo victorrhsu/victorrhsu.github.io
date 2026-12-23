@@ -15,7 +15,7 @@ I received a B.A. in Political Science from National Cheng Kung University in Ta
 
 <h2 style="font-size: 20px; margin-top: 40px; border-bottom: 2px solid #d3d3d3; padding-bottom: 2px;">Publications</h2>
 
-<ol reversed style="display: grid; row-gap: 8px;">
+<ol reversed start="2" style="display: grid; row-gap: 8px;">
   <li style="margin: 0;">
     <strong>Victor Y. Hsu</strong> &amp; Bethany Albertson. 2026.
     <a href="https://doi.org/10.1007/s11109-026-10234-8">“May It Please the People: Policy Responsiveness and Feedback in Prosecutorial Elections.”</a>
