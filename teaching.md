@@ -10,7 +10,7 @@ permalink: /teaching/
   <a href="/personal/">Personal</a>
 </nav>
 
-I am prepared to teach (1) introductory courses in American politics and (2) courses on courts and, more broadly, legal institutions, both in the U.S. context and from a comparative perspective.
+I am prepared to teach (1) Introduction to American Politics and (2) courses on courts and, more broadly, legal institutions, both in the U.S. context and from a comparative perspective.
 
 <h2 style="font-size: 20px; margin-top: 40px; border-bottom: 2px solid #d3d3d3; padding-bottom: 2px;">Sample Courses</h2>
 
