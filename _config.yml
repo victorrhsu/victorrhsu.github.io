@@ -2,6 +2,19 @@ theme: jekyll-theme-minimal
 title: Victor Y. Hsu
 
 description: |
+  <style>
+    header h1 a,
+    header h1 a:hover,
+    header h1 a:focus,
+    header h1 a:visited {
+      color: #267CB9 !important;
+      font-weight: bold !important;
+      text-decoration: none !important;
+      pointer-events: none;
+      cursor: default !important;
+    }
+  </style>
+
   <div style="margin-top: 18px;">
     Ph.D. student
     <br>
@@ -42,7 +55,8 @@ description: |
              style="width: 28px !important;
                     height: 28px !important;
                     max-width: 28px !important;
-                    margin: 0 !important;">
+                    margin: 0 !important;
+                    border-radius: 0 !important;">
       </a>
 
     </div>
