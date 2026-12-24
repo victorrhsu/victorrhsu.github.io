@@ -9,13 +9,16 @@ title: Home
   <a href="/personal/">Personal</a>
 </nav>
 
-Welcome! I’m a PhD student specializing in Public Law in the Department of Government and a Graduate Research Fellow at the Center for Law and Democracy at the University of Texas at Austin. My research interests focus on (1) judicial politics and judicial behavior and (2) how the behavior of legal elites shapes public opinion.
+Welcome! I’m a PhD student specializing in Public Law in the <a class="academic-link" href="https://liberalarts.utexas.edu/government/" target="_blank" rel="noopener noreferrer">Department of Government</a> and a Graduate Research Fellow at the <a class="academic-link" href="https://liberalarts.utexas.edu/lawanddemocracy/" target="_blank" rel="noopener noreferrer">Center for Law and Democracy</a> at the University of Texas at Austin. My research interests focus on (1) judicial politics and judicial behavior and (2) how the behavior of legal elites shapes public opinion.
 
 I received a B.A. in Political Science from National Cheng Kung University in Taiwan and an M.Sc. in Political Science from Universiteit Leiden in the Netherlands.
 
 <h2 style="font-size: 20px; margin-top: 40px; border-bottom: 2px solid #d3d3d3; padding-bottom: 2px;">Publications</h2>
 
 <style>
+  .academic-link,
+  .academic-link:hover,
+  .academic-link:focus,
   .publication-list a,
   .publication-list a:hover,
   .publication-list a:focus {
@@ -23,6 +26,7 @@ I received a B.A. in Political Science from National Cheng Kung University in Ta
     font-weight: normal !important;
   }
 
+  .academic-link:hover,
   .publication-list a:hover {
     text-decoration: underline !important;
   }
