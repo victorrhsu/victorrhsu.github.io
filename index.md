@@ -16,6 +16,10 @@ I received a B.A. in Political Science from National Cheng Kung University in Ta
 <h2 style="font-size: 20px; margin-top: 40px; border-bottom: 2px solid #d3d3d3; padding-bottom: 2px;">Publications</h2>
 
 <style>
+  html {
+    overflow-y: scroll;
+  }
+
   .academic-link,
   .academic-link:hover,
   .academic-link:focus,
@@ -39,12 +43,22 @@ I received a B.A. in Political Science from National Cheng Kung University in Ta
     cursor: pointer;
     color: #606060;
     font-weight: normal;
-    list-style: disclosure-closed;
-    display: list-item;
+    list-style: none;
   }
 
-  .publication-abstract[open] summary {
-    list-style: disclosure-open;
+  .publication-abstract summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .publication-abstract summary::before {
+    content: "▶";
+    display: inline-block;
+    width: 1em;
+    margin-right: 4px;
+  }
+
+  .publication-abstract[open] summary::before {
+    content: "▼";
   }
 
   .publication-abstract .abstract-text {
