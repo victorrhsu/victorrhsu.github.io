@@ -47,14 +47,14 @@ I received a B.A. in Political Science from National Cheng Kung University in Ta
   }
 
   .publication-abstract summary::before {
-    content: "▶";
+    content: "\25B6\FE0E";
     display: inline-block;
     width: 1em;
     margin-right: 4px;
   }
 
   .publication-abstract[open] summary::before {
-    content: "▼";
+    content: "\25BC\FE0E";
   }
 
   .publication-abstract .abstract-text {
